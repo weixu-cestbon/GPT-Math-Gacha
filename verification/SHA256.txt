@@ -1,0 +1,2 @@
+e4054b17be4c09c9bb99a8e283c604cafd3fc3de27031f8b9d15e66dd5f24e68  001-finite-group-sampling/Balanced.lean
+5772bda0b271ce641319183f6af12ca6eff5b5f1224c82a0d7208cf86a6af3ae  002-tripartite-cube/ThreeParts.lean

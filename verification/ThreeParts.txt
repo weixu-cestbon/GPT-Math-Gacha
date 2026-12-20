@@ -1,0 +1,5 @@
+'ThreeParts.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeParts.xline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeParts.zline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeParts.highWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeParts.realizes176' depends on axioms: [propext, Classical.choice, Quot.sound]

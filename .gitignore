@@ -1,0 +1,16 @@
+*
+!/.gitignore
+!/README.md
+!/README_EN.md
+!/AI_DISCLOSURE.md
+!/lean-toolchain
+!/lakefile.toml
+!/001-finite-group-sampling/
+!/002-tripartite-cube/
+!/verification/
+!/*/README.md
+!/001-finite-group-sampling/Balanced.lean
+!/002-tripartite-cube/ThreeParts.lean
+!/002-tripartite-cube/count.py
+!/verification/*.txt
+!/verification/check.sh
